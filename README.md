@@ -1,6 +1,6 @@
 # MaxVelo
 
-![MaxVelo](maxvelo.png)
+
 
 Mod MoonLoader para GTA San Andreas / SA-MP, criado por **lord.furia**.
 
